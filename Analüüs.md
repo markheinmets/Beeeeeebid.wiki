@@ -6,7 +6,7 @@
 - Vähendada tervishoiu koormust
 - Filtreeriks arvamusi (nt foorumitest)
 - Info on spetsialistide poolt kontrollitud
-- Kiiremini kätte saadav, lihtne ning selge
+- Kiiremini kätte saadav, ajakohane, lihtne ning selge
 - Lihtsutab otsuseid (nt kas tuua last lasteada või mitte)  
 - Saaks kasutada ennetuseks
 - Käitumis soovitused
