@@ -14,6 +14,8 @@
 
 # Kuidas me jõudsime lahenduseni?
 - Kriisi olukorras vigastuse ennetamine ja turvaline keskkond → lasteaiad → kuidas muuta infot lihtsasti kättesaadavamaks → töötajate pädevus ei pruugi olla piisav → rakendus
+![1695281671862-9ba9c0e3-02d3-492e-9e28-696e959c84d2_1](https://github.com/markheinmets/Beeeeeebid/assets/63167163/310fa647-4faf-411c-b1ba-97f76e9c773e)
+
 
 # Kasutajad
 - Admin
