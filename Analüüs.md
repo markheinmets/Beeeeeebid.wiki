@@ -22,3 +22,8 @@
 - Lasteaia töötajad
 - Lastevanemad
 - Tervishoiutöötajad
+
+![20230921_100259](https://github.com/markheinmets/Beeeeeebid/assets/63167163/67b15361-1c61-4547-ac4f-19a89e081e58)
+
+![20230921_100411](https://github.com/markheinmets/Beeeeeebid/assets/63167163/50a82b7e-ee0b-4c50-883a-22499b087653)
+
